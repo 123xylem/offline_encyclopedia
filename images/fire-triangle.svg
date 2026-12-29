@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="Fire triangle">
+  <rect width="480" height="320" fill="#f7f4ea"/>
+  <polygon points="240,40 420,280 60,280" fill="#fff" stroke="#173447" stroke-width="3"/>
+  <circle cx="240" cy="100" r="28" fill="#c45c26"/><text x="240" y="106" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="14">HEAT</text>
+  <circle cx="140" cy="240" r="28" fill="#2d6875"/><text x="140" y="246" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="12">FUEL</text>
+  <circle cx="340" cy="240" r="28" fill="#3a7d44"/><text x="340" y="246" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="11">OXYGEN</text>
+  <text x="240" y="310" text-anchor="middle" fill="#173447" font-family="Georgia,serif" font-size="14">Remove any side to stop the fire</text>
+</svg>

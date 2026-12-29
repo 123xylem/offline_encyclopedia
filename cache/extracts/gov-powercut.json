@@ -1,0 +1,11 @@
+{
+  "id": "gov-powercut",
+  "chapter": 1,
+  "label": "Power cuts and 105",
+  "url": "https://www.energynetworks.org/power-cuts",
+  "fetched": "2026-12-28",
+  "title": "Power cuts and 105",
+  "extract": "[fetch failed: HTTP Error 404: Not Found]\nUse known public UK facts for this topic and re-check the live page.",
+  "chars": 0,
+  "error": "HTTP Error 404: Not Found"
+}

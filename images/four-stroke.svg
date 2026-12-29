@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-label="Four stroke cycle">
+  <rect width="640" height="240" fill="#f7f4ea"/>
+  <g font-family="Georgia,serif" font-size="14" fill="#173447">
+    <rect x="20" y="40" width="130" height="120" rx="8" fill="#fff" stroke="#173447"/><text x="85" y="100" text-anchor="middle">1 Intake</text>
+    <rect x="170" y="40" width="130" height="120" rx="8" fill="#fff" stroke="#173447"/><text x="235" y="100" text-anchor="middle">2 Compress</text>
+    <rect x="320" y="40" width="130" height="120" rx="8" fill="#fff" stroke="#173447"/><text x="385" y="100" text-anchor="middle">3 Power</text>
+    <rect x="470" y="40" width="130" height="120" rx="8" fill="#e7f0ef" stroke="#2d6875"/><text x="535" y="100" text-anchor="middle">4 Exhaust</text>
+  </g>
+  <text x="320" y="210" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#173447">Air + fuel in, spark, work out, spent gases leave</text>
+</svg>

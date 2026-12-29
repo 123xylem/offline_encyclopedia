@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "notes": "Curated UK public pages only. No crawl. Re-check numbers before relying on them.",
+  "pages": [
+    {"id": "gov-prepare", "chapter": 1, "url": "https://www.gov.uk/government/publications/preparing-for-emergencies/preparing-for-emergencies", "label": "Preparing for emergencies"},
+    {"id": "gov-flood", "chapter": 1, "url": "https://www.gov.uk/prepare-for-flooding", "label": "Prepare for flooding"},
+    {"id": "gov-powercut", "chapter": 1, "url": "https://www.energynetworks.org/power-cuts", "label": "Power cuts and 105"},
+    {"id": "gov-999", "chapter": 2, "url": "https://www.gov.uk/contact-police", "label": "Contact police / 999 / 101"},
+    {"id": "gov-105", "chapter": 2, "url": "https://www.energynetworks.org/power-cuts", "label": "Power cut helpline 105"},
+    {"id": "gov-gas", "chapter": 2, "url": "https://www.nationalgas.com/emergency-contacts", "label": "Smell of gas / 0800 111 999"},
+    {"id": "gov-floodline", "chapter": 2, "url": "https://www.gov.uk/sign-up-for-flood-warnings", "label": "Flood warnings / Floodline"},
+    {"id": "nhs-111", "chapter": 2, "url": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-use-111/", "label": "When to use NHS 111"},
+    {"id": "nhs-999", "chapter": 2, "url": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/", "label": "When to call 999"},
+    {"id": "gov-fire-safety", "chapter": 3, "url": "https://www.gov.uk/government/publications/make-your-home-safe-from-fire", "label": "Make your home safe from fire"},
+    {"id": "nhs-hypothermia", "chapter": 3, "url": "https://www.nhs.uk/conditions/hypothermia/", "label": "Hypothermia"},
+    {"id": "gov-cold", "chapter": 3, "url": "https://www.nhs.uk/live-well/seasonal-health/keep-warm-keep-well/", "label": "Keep warm keep well"},
+    {"id": "nhs-water", "chapter": 4, "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/", "label": "Water and drinks"},
+    {"id": "gov-private-water", "chapter": 4, "url": "https://www.gov.uk/guidance/private-water-supplies", "label": "Private water supplies"},
+    {"id": "gov-boil-notice", "chapter": 4, "url": "https://www.dwi.gov.uk/private-water-supplies/", "label": "Drinking Water Inspectorate / private supplies"},
+    {"id": "fsa-fridge", "chapter": 5, "url": "https://www.food.gov.uk/safety-hygiene/chilling", "label": "Chilling and fridge safety"},
+    {"id": "fsa-powercut-food", "chapter": 5, "url": "https://www.food.gov.uk/safety-hygiene/food-and-kitchen-safety", "label": "Food and kitchen safety"},
+    {"id": "rhs-grow", "chapter": 5, "url": "https://www.rhs.org.uk/vegetables", "label": "Growing vegetables"},
+    {"id": "nhs-cpr", "chapter": 6, "url": "https://www.nhs.uk/conditions/first-aid/cpr/", "label": "CPR"},
+    {"id": "nhs-bleeding", "chapter": 6, "url": "https://www.nhs.uk/conditions/cuts-and-grazes/", "label": "Cuts, grazes and bleeding"},
+    {"id": "nhs-burns", "chapter": 6, "url": "https://www.nhs.uk/conditions/burns-and-scalds/", "label": "Burns and scalds"},
+    {"id": "nhs-stroke", "chapter": 6, "url": "https://www.nhs.uk/conditions/stroke/symptoms/", "label": "Stroke symptoms"},
+    {"id": "nhs-heart-attack", "chapter": 6, "url": "https://www.nhs.uk/conditions/heart-attack/symptoms/", "label": "Heart attack symptoms"},
+    {"id": "nhs-anaphylaxis", "chapter": 6, "url": "https://www.nhs.uk/conditions/anaphylaxis/", "label": "Anaphylaxis"},
+    {"id": "met-warnings", "chapter": 7, "url": "https://www.metoffice.gov.uk/weather/guides/warnings", "label": "Weather warnings"},
+    {"id": "met-lightning", "chapter": 7, "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/types-of-weather/thunder-and-lightning", "label": "Thunder and lightning"},
+    {"id": "os-map-reading", "chapter": 7, "url": "https://getoutside.ordnancesurvey.co.uk/guides/beginners-guide-to-grid-references/", "label": "Grid references"},
+    {"id": "ofcom-licence", "chapter": 8, "url": "https://www.ofcom.org.uk/spectrum/radio-equipment/amateur-radio-licence", "label": "Amateur radio licence"},
+    {"id": "bbc-receive", "chapter": 8, "url": "https://www.bbc.co.uk/reception", "label": "BBC reception help"},
+    {"id": "hse-electricity", "chapter": 9, "url": "https://www.hse.gov.uk/electricity/", "label": "Electrical safety"},
+    {"id": "gov-electrics", "chapter": 9, "url": "https://www.hse.gov.uk/electricity/information/duty.htm", "label": "Electrical duties overview"},
+    {"id": "gov-mot", "chapter": 10, "url": "https://www.gov.uk/getting-an-mot", "label": "MOT basics"},
+    {"id": "gov-tyres", "chapter": 10, "url": "https://www.gov.uk/tyre-tread-depth", "label": "Tyre tread depth"},
+    {"id": "brake-org", "chapter": 10, "url": "https://www.gov.uk/check-vehicle-tax", "label": "Vehicle tax check context"},
+    {"id": "ctc-puncture", "chapter": 11, "url": "https://www.cyclinguk.org/article/camping-and-touring/how-mend-puncture", "label": "Mend a puncture"},
+    {"id": "hse-hand-tools", "chapter": 12, "url": "https://www.hse.gov.uk/pubns/indg229.htm", "label": "Using work equipment safely"},
+    {"id": "gov-diy", "chapter": 12, "url": "https://www.hse.gov.uk/construction/", "label": "Construction health and safety"},
+    {"id": "nhs-co", "chapter": 13, "url": "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/", "label": "Carbon monoxide poisoning"},
+    {"id": "gov-co", "chapter": 13, "url": "https://www.gassaferegister.co.uk/help-and-advice/carbon-monoxide-poisoning/", "label": "Gas Safe CO advice"},
+    {"id": "who-sanitation", "chapter": 13, "url": "https://www.who.int/news-room/fact-sheets/detail/sanitation", "label": "Sanitation basics"},
+    {"id": "gov-energy", "chapter": 14, "url": "https://www.gov.uk/improve-energy-efficiency", "label": "Improve energy efficiency"},
+    {"id": "gov-solar", "chapter": 14, "url": "https://www.energysavingtrust.org.uk/advice/solar-panels/", "label": "Solar panels overview"},
+    {"id": "gov-community", "chapter": 17, "url": "https://www.gov.uk/government/publications/community-resilience-development-framework", "label": "Community resilience"},
+    {"id": "gov-local-resilience", "chapter": 17, "url": "https://www.gov.uk/guidance/local-resilience-forums-contact-details", "label": "Local resilience forums"},
+    {"id": "nhs-foraging", "chapter": 18, "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/", "label": "Eatwell guide context"},
+    {"id": "gov-wildlife", "chapter": 18, "url": "https://www.gov.uk/guidance/wildlife-licences", "label": "Wildlife licences"},
+    {"id": "gov-kit", "chapter": 19, "url": "https://www.gov.uk/government/publications/preparing-for-emergencies/preparing-for-emergencies", "label": "Household preparedness kit"},
+    {"id": "nhs-first-aid-kit", "chapter": 19, "url": "https://www.nhs.uk/conditions/first-aid/", "label": "First aid overview"}
+  ],
+  "images": [
+    {
+      "id": "fire-triangle",
+      "file": "fire-triangle.svg",
+      "chapter": 3,
+      "caption": "Fire needs heat, fuel and oxygen",
+      "source": "local-diagram",
+      "license": "CC0-equivalent project diagram"
+    },
+    {
+      "id": "water-steps",
+      "file": "water-treatment.svg",
+      "chapter": 4,
+      "caption": "Settle, filter, then boil or disinfect",
+      "source": "local-diagram",
+      "license": "CC0-equivalent project diagram"
+    },
+    {
+      "id": "grid-ref",
+      "file": "grid-reference.svg",
+      "chapter": 7,
+      "caption": "Read eastings then northings on an OS grid",
+      "source": "local-diagram",
+      "license": "CC0-equivalent project diagram"
+    },
+    {
+      "id": "radio-block",
+      "file": "radio-receiver.svg",
+      "chapter": 8,
+      "caption": "Simple radio receiver chain",
+      "source": "local-diagram",
+      "license": "CC0-equivalent project diagram"
+    },
+    {
+      "id": "circuit",
+      "file": "simple-circuit.svg",
+      "chapter": 9,
+      "caption": "Battery, switch, load and return path",
+      "source": "local-diagram",
+      "license": "CC0-equivalent project diagram"
+    },
+    {
+      "id": "four-stroke",
+      "file": "four-stroke.svg",
+      "chapter": 10,
+      "caption": "Four-stroke engine cycle",
+      "source": "local-diagram",
+      "license": "CC0-equivalent project diagram"
+    },
+    {
+      "id": "hypothermia-wrap",
+      "file": "hypothermia-care.svg",
+      "chapter": 3,
+      "caption": "Insulate, shelter and seek help",
+      "source": "local-diagram",
+      "license": "CC0-equivalent project diagram"
+    },
+    {
+      "id": "crop-calendar",
+      "file": "uk-crop-calendar.svg",
+      "chapter": 5,
+      "caption": "Simple UK outdoor crop seasons",
+      "source": "local-diagram",
+      "license": "CC0-equivalent project diagram"
+    }
+  ]
+}

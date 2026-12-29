@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" role="img" aria-label="Simple circuit">
+  <rect width="480" height="260" fill="#f7f4ea"/>
+  <path d="M80 80 H400 V180 H80 Z" fill="none" stroke="#173447" stroke-width="3"/>
+  <rect x="70" y="110" width="30" height="40" fill="#fff" stroke="#173447"/><text x="85" y="210" text-anchor="middle" font-family="Georgia,serif" font-size="12">Battery</text>
+  <line x1="200" y1="70" x2="200" y2="90" stroke="#173447" stroke-width="3"/>
+  <line x1="190" y1="70" x2="210" y2="70" stroke="#173447" stroke-width="3"/>
+  <text x="200" y="55" text-anchor="middle" font-family="Georgia,serif" font-size="12">Switch</text>
+  <circle cx="340" cy="80" r="14" fill="#c45c26"/><text x="340" y="55" text-anchor="middle" font-family="Georgia,serif" font-size="12">Lamp</text>
+  <text x="240" y="245" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#173447">A complete loop is required for current to flow</text>
+</svg>

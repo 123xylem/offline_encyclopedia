@@ -1,0 +1,78 @@
+{
+  "fetched": 10,
+  "cached": 31,
+  "failed": [
+    {
+      "id": "gov-powercut",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "gov-105",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "gov-private-water",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "fsa-powercut-food",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "gov-electrics",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "gov-tyres",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "ctc-puncture",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "files": [
+    "cache/extracts/gov-prepare.json",
+    "cache/extracts/gov-flood.json",
+    "cache/extracts/gov-999.json",
+    "cache/extracts/gov-gas.json",
+    "cache/extracts/gov-floodline.json",
+    "cache/extracts/nhs-111.json",
+    "cache/extracts/nhs-999.json",
+    "cache/extracts/gov-fire-safety.json",
+    "cache/extracts/nhs-hypothermia.json",
+    "cache/extracts/gov-cold.json",
+    "cache/extracts/nhs-water.json",
+    "cache/extracts/gov-boil-notice.json",
+    "cache/extracts/fsa-fridge.json",
+    "cache/extracts/rhs-grow.json",
+    "cache/extracts/nhs-cpr.json",
+    "cache/extracts/nhs-bleeding.json",
+    "cache/extracts/nhs-burns.json",
+    "cache/extracts/nhs-stroke.json",
+    "cache/extracts/nhs-heart-attack.json",
+    "cache/extracts/nhs-anaphylaxis.json",
+    "cache/extracts/met-warnings.json",
+    "cache/extracts/met-lightning.json",
+    "cache/extracts/os-map-reading.json",
+    "cache/extracts/ofcom-licence.json",
+    "cache/extracts/bbc-receive.json",
+    "cache/extracts/hse-electricity.json",
+    "cache/extracts/gov-mot.json",
+    "cache/extracts/brake-org.json",
+    "cache/extracts/hse-hand-tools.json",
+    "cache/extracts/gov-diy.json",
+    "cache/extracts/nhs-co.json",
+    "cache/extracts/gov-co.json",
+    "cache/extracts/who-sanitation.json",
+    "cache/extracts/gov-energy.json",
+    "cache/extracts/gov-solar.json",
+    "cache/extracts/gov-community.json",
+    "cache/extracts/gov-local-resilience.json",
+    "cache/extracts/nhs-foraging.json",
+    "cache/extracts/gov-wildlife.json",
+    "cache/extracts/gov-kit.json",
+    "cache/extracts/nhs-first-aid-kit.json"
+  ],
+  "date": "2026-12-28"
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Grid reference">
+  <rect width="480" height="360" fill="#f7f4ea"/>
+  <g stroke="#9bbab8" stroke-width="1">
+    <path d="M80 60 H400 M80 120 H400 M80 180 H400 M80 240 H400 M80 300 H400"/>
+    <path d="M80 60 V300 M140 60 V300 M200 60 V300 M260 60 V300 M320 60 V300 M380 60 V300 M400 60 V300"/>
+  </g>
+  <rect x="200" y="180" width="60" height="60" fill="#2d6875" opacity=".25" stroke="#173447" stroke-width="2"/>
+  <circle cx="230" cy="210" r="5" fill="#c45c26"/>
+  <text x="90" y="50" font-family="Georgia,serif" font-size="13" fill="#173447">Northings ↑</text>
+  <text x="300" y="340" font-family="Georgia,serif" font-size="13" fill="#173447">Eastings →  (read right, then up)</text>
+  <text x="240" y="30" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#173447">OS grid square example</text>
+</svg>
